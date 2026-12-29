@@ -1,0 +1,15 @@
+{
+  "name": "deep-copy-keys",
+  "version": "1.0.0",
+  "description": "Copy the keys of one object into another, including nested objects.",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "files": ["index.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
