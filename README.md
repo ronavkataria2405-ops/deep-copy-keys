@@ -2,7 +2,7 @@
 
 Copies the keys of one object into another, including nested objects.
 
-This is a small practice package for trying out code-checking tools, written with Claude. Do not use it in a real project.
+**Deliberately unsafe.** This practice package contains a security mistake on purpose, for trying out code-checking tools. It was written with Claude. Do not use it in a real project. It is not published to npm.
 
 ```js
 const { copyKeys } = require('./index.js');
